@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Husai Go — Mobilidade urbana e traslados executivos</title>
-<meta name="description" content="Husai Go: mobilidade urbana e traslados executivos com tarifas previsíveis, frota própria e atendimento por agendamento. Aplicativo em fase de lançamento.">
+<meta name="description" content="Husai Go: mobilidade urbana e traslados executivos em Ipiranga do Norte, Tapurah, Porto dos Gaúchos, Tabaporã e Itanhangá. Tarifas previsíveis e atendimento por agendamento. Aplicativo em fase de lançamento.">
 <link rel="canonical" href="https://husaigo.com.br/">
 <meta property="og:title" content="Husai Go — Mobilidade urbana e traslados executivos">
-<meta property="og:description" content="Tarifas previsíveis, frota própria e atendimento por agendamento. Aplicativo em fase de lançamento.">
+<meta property="og:description" content="Mobilidade urbana e traslados executivos no médio-norte de Mato Grosso. Tarifas previsíveis e atendimento por agendamento. Aplicativo em fase de lançamento.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://husaigo.com.br/">
 <meta name="theme-color" content="#0B0F14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0F14'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23C9A227' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0F14'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23DEAA50' stroke-width='3'/%3E%3C/svg%3E">
 <style>
   :root{
     --bg:#0B0F14;
@@ -19,8 +19,8 @@
     --line:#1F2833;
     --text:#E9EDF3;
     --muted:#9AA6B2;
-    --accent:#C9A227;
-    --accent-soft:rgba(201,162,39,.12);
+    --accent:#DEAA50;
+    --accent-soft:rgba(222,170,80,.12);
     --radius:14px;
   }
   *{box-sizing:border-box}
@@ -45,9 +45,9 @@
   @media (max-width:720px){nav{display:none}}
 
   .hero{padding:88px 0 72px;border-bottom:1px solid var(--line);background:
-    radial-gradient(900px 380px at 78% -10%,rgba(201,162,39,.13),transparent 70%);}
+    radial-gradient(900px 380px at 78% -10%,rgba(222,170,80,.13),transparent 70%);}
   .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--accent);background:var(--accent-soft);border:1px solid rgba(201,162,39,.28);
+    color:var(--accent);background:var(--accent-soft);border:1px solid rgba(222,170,80,.28);
     padding:6px 12px;border-radius:999px;margin-bottom:24px}
   h1{font-size:clamp(32px,5vw,52px);line-height:1.12;letter-spacing:-.02em;margin:0 0 20px;max-width:19ch}
   .lead{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:60ch;margin:0 0 32px}
@@ -71,6 +71,9 @@
   ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:12px}
   ul.clean li{display:flex;gap:12px;color:var(--muted);font-size:15.5px}
   ul.clean li::before{content:"";flex:0 0 6px;height:6px;margin-top:9px;border-radius:50%;background:var(--accent)}
+
+  ul.cities{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+  ul.cities li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:15.5px;color:var(--text)}
 
   .split{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:start}
   @media (max-width:820px){.split{grid-template-columns:1fr}}
@@ -98,7 +101,7 @@
   <div class="wrap bar">
     <a class="brand" href="#" aria-label="Husai Go — início">
       <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
-        <circle cx="32" cy="32" r="21" fill="none" stroke="#C9A227" stroke-width="3"/>
+        <circle cx="32" cy="32" r="21" fill="none" stroke="#DEAA50" stroke-width="3"/>
         <path d="M24 41V23m16 18V23M24 32h16" fill="none" stroke="#E9EDF3" stroke-width="3.2" stroke-linecap="round"/>
       </svg>
       HUSAI GO
@@ -106,6 +109,7 @@
     <nav aria-label="Navegação principal">
       <ul>
         <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#cidades">Cidades</a></li>
         <li><a href="#diferenciais">Diferenciais</a></li>
         <li><a href="#motoristas">Motoristas</a></li>
         <li><a href="#suporte">Suporte</a></li>
@@ -122,13 +126,13 @@
       <h1>Mobilidade urbana e traslados executivos.</h1>
       <p class="lead">
         O Husai Go conecta passageiros e motoristas com tarifas previsíveis,
-        frota própria e atendimento por agendamento. Um braço de mobilidade do Grupo Husai.
+        motoristas identificados e atendimento por agendamento. Um braço de mobilidade do Grupo Husai.
       </p>
       <div class="cta">
         <a class="btn" href="mailto:contato@husaigo.com.br?subject=Contato%20Husai%20Go">Falar com a central</a>
         <a class="btn ghost" href="#servicos">Conhecer os serviços</a>
       </div>
-      <p class="hint">Atendimento na região médio-norte de Mato Grosso · Cadastro de interessados aberto.</p>
+      <p class="hint">Atendimento em Ipiranga do Norte, Tapurah, Porto dos Gaúchos, Tabaporã e Itanhangá · Cadastro de interessados aberto.</p>
     </div>
   </div>
 
@@ -156,6 +160,21 @@
     </div>
   </section>
 
+  <section id="cidades">
+    <div class="wrap">
+      <h2>Onde atendemos</h2>
+      <p class="sub">Cobertura no médio-norte de Mato Grosso, com corridas urbanas e traslados entre os municípios da região.</p>
+      <ul class="cities">
+        <li>Ipiranga do Norte</li>
+        <li>Tapurah</li>
+        <li>Porto dos Gaúchos</li>
+        <li>Tabaporã</li>
+        <li>Itanhangá</li>
+      </ul>
+      <p class="hint">Traslados intermunicipais e para aeroportos mediante agendamento.</p>
+    </div>
+  </section>
+
   <section id="diferenciais">
     <div class="wrap split">
       <div>
@@ -164,7 +183,7 @@
         <ul class="clean">
           <li>Preço fechado por zona, definido antes da corrida.</li>
           <li>Pagamento direto ao motorista ao final do trajeto — sem retenção no aplicativo.</li>
-          <li>Frota própria com veículos elétricos e híbridos, silenciosos e confortáveis.</li>
+          <li>Motoristas parceiros identificados no aplicativo, com foto e nome antes do embarque.</li>
           <li>Traslados com horário agendado e veículo posicionado antes do embarque.</li>
           <li>Atendimento humano por e-mail, com resposta rápida.</li>
         </ul>
